@@ -1,55 +1,35 @@
 # Turismo 2D
 
-Jogo de corrida 2D com perspectiva pseudo-3D (visão traseira do veículo com profundidade de pista), desenvolvido em Lua com o framework LÖVE 0.10.2.
+> Jogo de corrida 2D com perspectiva pseudo-3D (visão traseira do veículo com profundidade de pista), desenvolvido em **Lua** com o framework **LÖVE 0.10.2**.
 
 ## Sobre o jogo
 
-**Turismo 2D** coloca o jogador ao volante de carros de passeio em corridas contra o tempo e adversários. O jogo conta com sistema de marchas manuais, consumo de combustível (com galões coletáveis na pista), semáforo de largada, efeitos de derrapagem em curvas e sistema de progressão salvo em arquivo.
+**Turismo 2D** coloca o jogador ao volante de carros de passeio em corridas contra o tempo e adversários. O jogo conta com:
 
-## Tecnologias
+- Sistema de marchas manuais (1ª à 4ª marcha)
+- Consumo de combustível com galões coletáveis na pista
+- Semáforo de largada e efeitos sonoros de derrapagem em curvas
+- Sistema de progressão salvo em arquivo (`save_game_perfil.txt`)
+
+## Tecnologias e requisitos
 
 - **Linguagem:** Lua
-- **Framework:** LÖVE (Love2D) 0.10.2
-- **Bibliotecas auxiliares:** `animsprite`, `classe`, `direcao`, `reta_curva`
+- **Framework:** LÖVE (Love2D) `0.10.2`
+- **Módulos auxiliares:** `animsprite`, `classe`, `direcao`, `reta_curva`
 - **IDE:** ZeroBrane Studio
 
-> **Importante:** O projeto foi desenvolvido para o **LÖVE 0.10.2**. Versões mais recentes (11.x) podem apresentar incompatibilidades na API gráfica e de áudio (como o formato de `love.audio.newSource` e escala de cores de 0 a 255).
+> **Atenção:** Este projeto foi feito para o **LÖVE 0.10.2**. Versões mais recentes (como `11.x`) podem causar incompatibilidades na API gráfica e de áudio (por exemplo, assinatura de `love.audio.newSource` e escala de cores de `0` a `255`).
 
 ## Estrutura do projeto
 
-- `main.lua`: ponto de entrada, loop principal (`love.load`, `love.update`), física de aceleração/impulso, sistema de menus e áudio.
-- `reta_curva.lua`: controle de geometria, curvas e retas da pista.
-- `direcao.lua`: lógica de esterçamento e movimentação lateral do veículo.
-- `animsprite.lua`: gerenciamento de sprites animados (usado na tela de seleção de carros).
-- `classe.lua`: suporte à orientação a objetos em Lua.
-- `save_game_perfil.txt`: arquivo de texto que armazena o progresso de pistas desbloqueadas.
-- `img/`: sprites dos carros, cenários, placas, velocímetro e interfaces.
-- `snd/game-music/`: trilhas sonoras e efeitos de motor, buzina, derrapagem e semáforo.
-- `fon/`: fontes digitais e estilizadas para HUD e velocímetro.
-
-## Como rodar
-
-### Opção 1: pelo ZeroBrane Studio
-
-1. Baixe o LÖVE 0.10.2 (`love-0.10.2-win64.zip`) e extraia em uma pasta, por exemplo `C:\love-0.10.2-win64\`.
-2. Abra o **ZeroBrane Studio**.
-3. Vá em **Edit → Preferences → Settings: User** e adicione o caminho do executável:
-   ```lua
-   path.love = [[C:\love-0.10.2-win64\love.exe]]
-
-   Reinicie o ZeroBrane Studio.
-
-Abra o main.lua do projeto (File → Open).
-
-Defina a pasta do projeto em Project → Project Directory → Set From Current File.
-
-Selecione o interpretador em Project → Lua Interpreter → LÖVE.
-
-Rode com F6 (Project → Run). Para parar, use Shift+F5.
-
-Opção 2: pela linha de comando
-Com o LÖVE 0.10.2 instalado, execute na pasta raiz do projeto:
-love .
-
-
-ControlesNavegação nos MenusTeclaAçãoLInicia o jogo na tela de apresentação⬅️ / ➡️Navega entre marcas, carros, modos e pistasEConfirma seleção de marca e tipo de pistaWConfirma seleção do carro e inicia a corridaVVolta para a etapa anterior de seleçãoDurante a CorridaTeclaAção⬆️ Seta para cimaAcelera (após a luz verde do semáforo)⬇️ Seta para baixoFreia / desacelera⬅️ Seta para esquerdaVira para a esquerda➡️ Seta para direitaVira para a direitaMPassa a marcha (1ª até 4ª marcha)BBuzinaF11Fecha o jogoAutorJosé Felipe (@josefelipesouza)
+```text
+Turismo-2D/
+├── main.lua              # Ponto de entrada, loop principal, física, menus e áudio
+├── reta_curva.lua        # Geometria, curvas e retas da pista
+├── direcao.lua           # Esterçamento e movimentação lateral do veículo
+├── animsprite.lua        # Sprites animados (seleção de carros)
+├── classe.lua            # Suporte à orientação a objetos em Lua
+├── save_game_perfil.txt  # Progresso de pistas desbloqueadas
+├── img/                  # Sprites de carros, cenários, placas, velocímetro e UI
+├── snd/game-music/       # Músicas e efeitos (motor, buzina, derrapagem, semáforo)
+└── fon/                  # Fontes para HUD e velocímetro
