@@ -33,3 +33,7 @@ Turismo-2D/
 ├── img/                  # Sprites de carros, cenários, placas, velocímetro e UI
 ├── snd/game-music/       # Músicas e efeitos (motor, buzina, derrapagem, semáforo)
 └── fon/                  # Fontes para HUD e velocímetro
+
+Como rodarOpção 1: pelo ZeroBrane StudioBaixe o LÖVE 0.10.2 (love-0.10.2-win64.zip) e extraia em uma pasta, por exemplo C:\love-0.10.2-win64\.Abra o ZeroBrane Studio.Acesse Edit → Preferences → Settings: User e adicione o caminho do executável:Luapath.love = [[C:\love-0.10.2-win64\love.exe]]
+Reinicie o ZeroBrane Studio.Abra o arquivo main.lua do projeto (File → Open).Defina a pasta do projeto em Project → Project Directory → Set From Current File.Selecione o interpretador em Project → Lua Interpreter → LÖVE.Execute o jogo com F6 (Project → Run). Para encerrar a execução, use Shift + F5.Opção 2: pela linha de comandoCom o LÖVE 0.10.2 disponível no ambiente, abra o terminal na pasta raiz do projeto e execute:Bashlove .
+ControlesNavegação nos menusTeclaAçãoLInicia o jogo na tela de apresentação⬅️ / ➡️Navega entre marcas, carros, modos e pistasEConfirma a seleção de marca e tipo de pistaWConfirma a seleção do carro e inicia a corridaVVolta para a etapa anterior de seleçãoDurante a corridaTeclaAção⬆️ (Seta para cima)Acelera (após a luz verde do semáforo)⬇️ (Seta para baixo)Freia / desacelera⬅️ (Seta para esquerda)Vira para a esquerda➡️ (Seta para direita)Vira para a direitaMPassa a marcha (1ª até 4ª marcha)BAciona a buzinaF11Fecha o jogoAutorJosé Felipe (@josefelipesouza)
