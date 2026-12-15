@@ -1,0 +1,5 @@
+fundo1 = ceu
+fundo2 = panorama1
+fundo3 = panorama2
+fundo4 = mantiqueira
+
